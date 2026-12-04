@@ -31,11 +31,14 @@ export function SignIn() {
   const { status } = useStatus()
 
   return (
-    <AuthLayout>
-      <div className='w-full space-y-8'>
+    <AuthLayout salpxVariant='sign-in'>
+      <div className='w-full space-y-6'>
         <div className='space-y-2'>
-          <h2 className='text-center text-2xl font-semibold tracking-tight sm:text-left'>
-            {t('Sign in')}
+          <h2
+            id='salpx-auth-title'
+            className='text-2xl font-semibold tracking-tight'
+          >
+            {t('Sign in to SalpX')}
           </h2>
           {!status?.self_use_mode_enabled &&
             status?.register_enabled !== false && (
